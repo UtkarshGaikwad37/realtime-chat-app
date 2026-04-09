@@ -12,13 +12,13 @@ Featuring secure authentication, online status, and cloud image upload support.
 ### 💻 Desktop View
 
 <p align="center">
-  <img src="./screenshots/chat_interface.png" width="45%" />
-  <img src="./screenshots/chat_users.png" width="45%" />
+  <img src="./website_images/chat_interface.png" width="45%" />
+  <img src="./website_images/chat_users.png" width="45%" />
 </p>
 
 <p align="center">
-  <img src="./screenshots/login_page.png" width="45%" />
-  <img src="./screenshots/user_profile.png" width="45%" />
+  <img src="./website_images/login_page.png" width="45%" />
+  <img src="./website_images/user_profile.png" width="45%" />
 </p>
 
 ---
@@ -26,8 +26,8 @@ Featuring secure authentication, online status, and cloud image upload support.
 ### 📱 Mobile View
 
 <p align="center">
-  <img src="./screenshots/mobile_view.png" width="30%" />
-  <img src="./screenshots/mobile_view_chat.png" width="30%" />
+  <img src="./website_images/mobile_view.png" width="30%" />
+  <img src="./website_images/mobile_view_chat.png" width="30%" />
 </p>
 
 ---
